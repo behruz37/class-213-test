@@ -1,0 +1,33 @@
+.website_title{
+    width: 430px;
+    height: 30px;
+    background-color: #311313;
+    color: white;
+    font-size: 48px;
+    padding: 26px 0;
+}
+body{
+    background-color: #2A5D5A;
+}
+.container{
+    width: 1000px;
+    background-color: black;
+    padding: 39px 0;
+    border: 10px solid #FF0606;
+}
+.first_child{
+    width: 890px;
+    background-color: #1FE8B7;
+    padding: 54px 40px;
+    padding: 20px 0;
+    margin-bottom: 20px;
+  
+}
+.first_chald{
+    width: 890px;
+    height: auto;
+    background-color: #1FE8B7;
+    padding: 20px 0;
+
+    
+}
